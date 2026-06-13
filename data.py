@@ -6,6 +6,9 @@ TEXT_ERROR_USER = 'User already exists'
 TEXT_ERROR_USER_1 = 'Email, password and name are required fields'
 TEXT_ERROR_USER_2 = 'email or password are incorrect'
 MESSAGE_NOT_AUTH = "You should be authorised"
+ORDER_ERROR_HASH = "One or more ids provided are incorrect"
+ORDER_ERROR_NOT_ING = "Ingredient ids must be provided"
+ORDER_ERROR_NOT_AUTH = "You should be authorised"
 
 MISSING_FIELD_PARAMS = [
     {"email": "", "password": "validPassword123", "name": "TestUser"},

@@ -44,3 +44,7 @@ def verify_api_success(status_code: int, response: dict, expected_status: int = 
     if not response.get("success"):
         errors.append(f"API success: ожидался True, получен {response.get('success')}")
     return errors
+
+def generate_user_data():
+    email, password, name = generate_random_email_password_and_name()
+    return {"email": email, "password": password, "name": name}

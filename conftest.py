@@ -39,3 +39,11 @@ def authorized_user_with_order(api_order, create_and_delete_user):
         access_token=user_info["access_token"]
     )
     return user_info
+
+@pytest.fixture
+def cleanup_user(api_user):
+    access_tokens = []
+    yield access_tokens
+    for access_token in access_tokens:
+        if access_token:
+            api_user.delete_user(access_token)
